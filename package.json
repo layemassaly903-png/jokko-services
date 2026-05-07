@@ -1,0 +1,18 @@
+{
+    "name": "jokko-services",
+    "version": "1.0.0",
+    "description": "Multi-service platform for Senegal",
+    "scripts": {
+        "dev": "php -S localhost:8000 -t public",
+        "build": "webpack --mode production",
+        "watch": "webpack --mode development --watch"
+    },
+    "dependencies": {
+        "bootstrap": "^5.3.0",
+        "@fortawesome/fontawesome-free": "^6.4.0"
+    },
+    "devDependencies": {
+        "webpack": "^5.0.0",
+        "webpack-cli": "^5.0.0"
+    }
+}

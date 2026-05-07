@@ -1,0 +1,31 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+/vendor
+/node_modules
+composer.lock
+package-lock.json
+
+# Cache & Sessions
+/storage/cache/*
+/storage/sessions/*
+/storage/logs/*
+!.gitkeep
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.bak
